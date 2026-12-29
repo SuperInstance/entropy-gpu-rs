@@ -136,3 +136,11 @@ See the full architecture: [ARCHITECTURE.md](https://github.com/SuperInstance/Su
 ## License
 
 MIT
+
+## Proving ground
+
+Measured on the ProArt proving ground, 2026-12-29:
+
+- cargo test on ProArt (CARGO_BUILD_JOBS=2): 17 passed, 0 failed.
+- cargo clippy --all-targets: rc=0, 8 warning lines.
+- no example/bench in repo; test counts above are the measured record.
